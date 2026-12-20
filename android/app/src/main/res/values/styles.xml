@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#263238</item>
+        <item name="colorPrimaryDark">#1B2529</item>
+        <item name="colorAccent">#455A64</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+        <item name="android:statusBarColor">#263238</item>
+        <item name="android:navigationBarColor">#263238</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+
+    <style name="ExitDialogTheme" parent="Theme.AppCompat.Light.Dialog.Alert">
+        <item name="colorPrimary">#263238</item>
+        <item name="colorAccent">#455A64</item>
+        <item name="android:windowMinWidthMajor">75%</item>
+        <item name="android:windowMinWidthMinor">75%</item>
+        <item name="android:windowBackground">@drawable/dialog_background</item>
+    </style>
+</resources>

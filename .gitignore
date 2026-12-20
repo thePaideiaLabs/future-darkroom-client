@@ -1,0 +1,10 @@
+.DS_Store
+.release_assets/
+desktop/node_modules/
+desktop/release/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/app/keystore.properties
+android/app/*.keystore
